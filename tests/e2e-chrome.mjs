@@ -83,7 +83,7 @@ try {
   assert(fullBodyText.includes('go.yaml.in/yaml/v4 v4.0.0'), 'Missing Compose parser@ver header');
   assert(fullBodyText.includes('yaml (eemeli) v2.9.1'), 'Missing eemeli/yaml@ver header');
   assert(fullBodyText.includes('Why isn’t GitHub Actions a live column?'), 'Missing GitHub Actions exclusion note');
-  assert(fullBodyText.includes('Runs locally in your browser — your YAML is never sent to any server'), 'Missing privacy note');
+  assert(fullBodyText.includes('Your YAML stays in your browser. The only network requests download the parsers.'), 'Missing privacy note');
 
   // Verify lazy load: NEITHER parsers.wasm NOR pyodide.js was fetched on initial visit
   const fetchedWasmBefore = requestedUrls.some((u) => u.includes('parsers.wasm'));

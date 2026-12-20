@@ -8,7 +8,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Kubernetes and Ansible read the same YAML differently." />
-  <meta property="og:description" content="Live side-by-side comparison of real YAML parsers running in WebAssembly and JavaScript — no approximations, no server uploads." />
+  <meta property="og:description" content="Live side-by-side comparison of real, unmodified YAML parsers running in WebAssembly and JavaScript. Your YAML stays in your browser." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:image" content="https://yaml-parser-diff.pages.dev/og.png" />
   <meta property="og:image:width" content="1200" />
@@ -22,8 +22,8 @@
 <body>
   <div class="topline">
     <div class="wrap">
-      <span>Real parsers in WebAssembly &amp; JS — zero approximations</span>
-      <span>Runs locally in your browser — your YAML is never sent to any server (initial parser download only)</span>
+      <span>Real, unmodified parsers in WebAssembly and JS</span>
+      <span>Your YAML stays in your browser. The only network requests download the parsers.</span>
     </div>
   </div>
 
@@ -31,8 +31,8 @@
     <div class="wrap">
       <h1>Kubernetes and Ansible read the same YAML differently.</h1>
       <p class="subtitle">
-        Even parsers built on YAML 1.1 disagree on booleans, sexagesimals, octals, scientific notation, and keys.
-        Below are the exact outputs of four real, unmodified parsers on the same 11-line file.
+        Even parsers built on YAML 1.1 disagree on booleans, base-60 times like 12:30, octals, scientific notation, and keys.
+        Below are the exact outputs of four real, unmodified parsers on the same 11-entry file.
       </p>
     </div>
   </header>
@@ -66,15 +66,15 @@
 
       <aside class="gha-note" aria-label="Why GitHub Actions is excluded">
         <strong>Why isn&rsquo;t GitHub Actions a live column?</strong>
-        The open-source <code>actions/runner</code> parser (.NET 8 + <code>YamlDotNet 5.3.0</code>) historically disallowed YAML anchors, while GitHub.com&rsquo;s closed-source server-side workflow parser enabled anchors &amp; aliases on
-        <a href="https://github.blog/changelog/2025-09-18-actions-yaml-anchors-and-non-public-workflow-templates/" target="_blank" rel="noopener noreferrer">September 18, 2025</a>
-        (still without <code>&lt;&lt;:</code> merge keys). Because this tool only runs real, verifiable parsers—never JavaScript approximations—GitHub Actions is intentionally excluded rather than guessed.
+        GitHub&rsquo;s hosted workflow parser is closed source. It added anchors and aliases on
+        <a href="https://github.blog/changelog/2025-09-18-actions-yaml-anchors-and-non-public-workflow-templates/" target="_blank" rel="noopener noreferrer">September 18, 2025</a>,
+        still without <code>&lt;&lt;:</code> merge keys, so the open-source runner no longer matches it. This tool only shows parsers it can actually run, so GitHub Actions is left out rather than guessed.
       </aside>
 
       <section class="editor-section" aria-labelledby="editor-heading">
         <div class="editor-header">
           <h2 id="editor-heading">Try your own YAML</h2>
-          <span class="privacy-note">Runs locally in your browser — your YAML is never sent to any server (initial parser download only).</span>
+          <span class="privacy-note">Your YAML stays in your browser. The only network requests download the parsers.</span>
         </div>
 
         <div id="preset-bar" class="preset-bar" role="group" aria-label="YAML presets"></div>
@@ -91,7 +91,7 @@
     <div class="wrap">
       <p>
         Built as part of <a href="https://github.com/mogitate-lab" target="_blank" rel="noopener noreferrer">Shipyard Log</a>.
-        All four columns execute upstream parser implementations directly in your browser (Go WebAssembly, Pyodide + PyYAML, and JavaScript).
+        All four columns execute upstream parser implementations directly in your browser once the live parsers are loaded (Go WebAssembly, Pyodide + PyYAML, and JavaScript).
       </p>
       <p>
         Independent developer tool; not affiliated with Kubernetes, Ansible, Docker, or GitHub.

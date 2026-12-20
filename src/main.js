@@ -440,9 +440,9 @@ function init() {
     window.history.replaceState(null, '', hash);
     try {
       await navigator.clipboard.writeText(shareUrl);
-      els.shareBtn.textContent = 'Copied link!';
+      els.shareBtn.textContent = 'Link copied';
     } catch {
-      els.shareBtn.textContent = 'URL updated!';
+      els.shareBtn.textContent = 'Link is in the address bar';
     }
     setTimeout(() => {
       els.shareBtn.textContent = 'Copy share link';

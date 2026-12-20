@@ -1,8 +1,8 @@
 export const PRESETS = [
   {
     id: 'killer',
-    label: '11-Line Killer Sample',
-    description: 'Every single line splits across the four real parsers.',
+    label: '11-Entry Killer Sample',
+    description: 'Every single entry splits across the four real parsers.',
     yaml: `country: NO
 confirm: y
 backup_time: 12:30
