@@ -1,0 +1,234 @@
+[
+  {
+    "id": "bool_no_lower",
+    "yaml": "v: no"
+  },
+  {
+    "id": "bool_NO_upper",
+    "yaml": "v: NO"
+  },
+  {
+    "id": "bool_No_title",
+    "yaml": "v: No"
+  },
+  {
+    "id": "bool_yes_lower",
+    "yaml": "v: yes"
+  },
+  {
+    "id": "bool_YES_upper",
+    "yaml": "v: YES"
+  },
+  {
+    "id": "bool_Yes_title",
+    "yaml": "v: Yes"
+  },
+  {
+    "id": "bool_on_lower",
+    "yaml": "v: on"
+  },
+  {
+    "id": "bool_off_lower",
+    "yaml": "v: off"
+  },
+  {
+    "id": "bool_ON_upper",
+    "yaml": "v: ON"
+  },
+  {
+    "id": "bool_OFF_upper",
+    "yaml": "v: OFF"
+  },
+  {
+    "id": "bool_y_lower",
+    "yaml": "v: y"
+  },
+  {
+    "id": "bool_Y_upper",
+    "yaml": "v: Y"
+  },
+  {
+    "id": "bool_n_lower",
+    "yaml": "v: n"
+  },
+  {
+    "id": "bool_N_upper",
+    "yaml": "v: N"
+  },
+  {
+    "id": "bool_true_lower",
+    "yaml": "v: true"
+  },
+  {
+    "id": "bool_True_title",
+    "yaml": "v: True"
+  },
+  {
+    "id": "bool_TRUE_upper",
+    "yaml": "v: TRUE"
+  },
+  {
+    "id": "bool_false_lower",
+    "yaml": "v: false"
+  },
+  {
+    "id": "bool_False_title",
+    "yaml": "v: False"
+  },
+  {
+    "id": "bool_FALSE_upper",
+    "yaml": "v: FALSE"
+  },
+  {
+    "id": "null_lower",
+    "yaml": "v: null"
+  },
+  {
+    "id": "null_title",
+    "yaml": "v: Null"
+  },
+  {
+    "id": "null_upper",
+    "yaml": "v: NULL"
+  },
+  {
+    "id": "null_tilde",
+    "yaml": "v: ~"
+  },
+  {
+    "id": "null_empty",
+    "yaml": "v:"
+  },
+  {
+    "id": "sexag_12_30",
+    "yaml": "v: 12:30"
+  },
+  {
+    "id": "sexag_01_02_03",
+    "yaml": "v: 01:02:03"
+  },
+  {
+    "id": "num_underscore",
+    "yaml": "v: 1_000"
+  },
+  {
+    "id": "oct_08",
+    "yaml": "v: 08"
+  },
+  {
+    "id": "oct_010",
+    "yaml": "v: 010"
+  },
+  {
+    "id": "oct_0o644",
+    "yaml": "v: 0o644"
+  },
+  {
+    "id": "oct_0644",
+    "yaml": "v: 0644"
+  },
+  {
+    "id": "hex_0x1F",
+    "yaml": "v: 0x1F"
+  },
+  {
+    "id": "sci_1e5",
+    "yaml": "v: 1e5"
+  },
+  {
+    "id": "sci_1_0e5",
+    "yaml": "v: 1.0e5"
+  },
+  {
+    "id": "float_1_10",
+    "yaml": "v: 1.10"
+  },
+  {
+    "id": "int_plus1",
+    "yaml": "v: +1"
+  },
+  {
+    "id": "int_neg0",
+    "yaml": "v: -0"
+  },
+  {
+    "id": "float_inf",
+    "yaml": "v: .inf"
+  },
+  {
+    "id": "float_ninf",
+    "yaml": "v: -.inf"
+  },
+  {
+    "id": "float_nan",
+    "yaml": "v: .nan"
+  },
+  {
+    "id": "bigint_2p53p1",
+    "yaml": "v: 9007199254740993"
+  },
+  {
+    "id": "bigint_gt_int64",
+    "yaml": "v: 9223372036854775808"
+  },
+  {
+    "id": "hex_gt_int32",
+    "yaml": "v: 0xFFFFFFFF"
+  },
+  {
+    "id": "date_ymd",
+    "yaml": "v: 2026-12-20"
+  },
+  {
+    "id": "date_iso_utc",
+    "yaml": "v: 2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "dup_keys",
+    "yaml": "a: 1\na: 2"
+  },
+  {
+    "id": "merge_key",
+    "yaml": "base: &base\n  x: 1\n  y: 2\nchild:\n  <<: *base\n  y: 3"
+  },
+  {
+    "id": "anchor_alias",
+    "yaml": "a: &ref hello\nb: *ref"
+  },
+  {
+    "id": "key_on",
+    "yaml": "on:\n  push: true"
+  },
+  {
+    "id": "key_no",
+    "yaml": "no: Norway"
+  },
+  {
+    "id": "key_float",
+    "yaml": "1.0: release"
+  },
+  {
+    "id": "quoted_vs_plain",
+    "yaml": "plain: no\nsingle: 'no'\ndouble: \"no\""
+  },
+  {
+    "id": "multi_doc",
+    "yaml": "---\na: 1\n---\nb: 2"
+  },
+  {
+    "id": "version_semver",
+    "yaml": "v1: 1.10\nv2: 1.10.0"
+  },
+  {
+    "id": "zip_01234",
+    "yaml": "zip: 01234\ncode: 0800"
+  },
+  {
+    "id": "explicit_str_tag",
+    "yaml": "v: !!str true"
+  },
+  {
+    "id": "flow_on_off",
+    "yaml": "env: {on: yes, off: no}"
+  }
+]

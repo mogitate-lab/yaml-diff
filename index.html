@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YAML Parser Diff — Kubernetes and Ansible read the same YAML differently</title>
+  <meta name="description" content="Compare how real YAML parsers — sigs.k8s.io/yaml (Kubernetes), PyYAML (Ansible), go.yaml.in/yaml/v4 (Docker Compose), and eemeli/yaml — interpret the exact same YAML in your browser." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kubernetes and Ansible read the same YAML differently." />
+  <meta property="og:description" content="Live side-by-side comparison of real YAML parsers running in WebAssembly and JavaScript — no approximations, no server uploads." />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href="https://yaml-parser-diff.pages.dev/" />
+  <meta property="og:url" content="https://yaml-parser-diff.pages.dev/" />
+  <script data-goatcounter="https://mogitate-lab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <div class="topline">
+    <div class="wrap">
+      <span>Real parsers in WebAssembly &amp; JS — zero approximations</span>
+      <span>Runs locally in your browser — your YAML is never sent to any server (initial parser download only)</span>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="wrap">
+      <h1>Kubernetes and Ansible read the same YAML differently.</h1>
+      <p class="subtitle">
+        Even parsers built on YAML 1.1 disagree on booleans, sexagesimals, octals, scientific notation, and keys.
+        Below are the exact outputs of four real, unmodified parsers on the same 11-line file.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <span id="summary-badge" class="summary-badge" aria-live="polite">11 / 11 entries differ</span>
+          <label class="toggle-label">
+            <input type="checkbox" id="diff-only-toggle" />
+            <span>Differences only</span>
+          </label>
+        </div>
+        <div class="toolbar-right">
+          <button type="button" id="load-live-btn" class="btn">Load live parsers</button>
+          <button type="button" id="share-btn" class="btn btn-primary">Copy share link</button>
+        </div>
+      </div>
+
+      <div class="table-wrap" role="region" aria-label="YAML parser comparison table" tabindex="0">
+        <table class="diff-table">
+          <thead id="diff-thead"></thead>
+          <tbody id="diff-tbody"></tbody>
+        </table>
+      </div>
+
+      <p class="hint-line">
+        Tip: Wrap ambiguous scalars and keys in quotes (<code>"NO"</code>, <code>"y"</code>, <code>"12:30"</code>, <code>"0644"</code>, <code>"on"</code>) to make all four parsers agree.
+      </p>
+
+      <aside class="gha-note" aria-label="Why GitHub Actions is excluded">
+        <strong>Why isn&rsquo;t GitHub Actions a live column?</strong>
+        The open-source <code>actions/runner</code> parser (.NET 8 + <code>YamlDotNet 5.3.0</code>) historically disallowed YAML anchors, while GitHub.com&rsquo;s closed-source server-side workflow parser enabled anchors &amp; aliases on
+        <a href="https://github.blog/changelog/2025-09-18-actions-yaml-anchors-and-non-public-workflow-templates/" target="_blank" rel="noopener noreferrer">September 18, 2025</a>
+        (still without <code>&lt;&lt;:</code> merge keys). Because this tool only runs real, verifiable parsers—never JavaScript approximations—GitHub Actions is intentionally excluded rather than guessed.
+      </aside>
+
+      <section class="editor-section" aria-labelledby="editor-heading">
+        <div class="editor-header">
+          <h2 id="editor-heading">Try your own YAML</h2>
+          <span class="privacy-note">Runs locally in your browser — your YAML is never sent to any server (initial parser download only).</span>
+        </div>
+
+        <div id="preset-bar" class="preset-bar" role="group" aria-label="YAML presets"></div>
+
+        <label for="yaml-editor" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">YAML input</label>
+        <textarea id="yaml-editor" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" aria-label="YAML input"></textarea>
+
+        <div id="engine-status" class="engine-status" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>
+        Built as part of <a href="https://github.com/mogitate-lab" target="_blank" rel="noopener noreferrer">Shipyard Log</a>.
+        All four columns execute upstream parser implementations directly in your browser (Go WebAssembly, Pyodide + PyYAML, and JavaScript).
+      </p>
+      <p>
+        Independent developer tool; not affiliated with Kubernetes, Ansible, Docker, or GitHub.
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

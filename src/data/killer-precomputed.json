@@ -1,0 +1,529 @@
+{
+  "yaml": "country: NO\nconfirm: y\nbackup_time: 12:30\nfile_mode: 0644\noctal_v12: 0o644\nmonth: 08\nbatch_size: 1_000\ntimeout_ms: 1e5\nrelease_date: 2026-12-20\nsnowflake_id: 9007199254740993\non:\n  push: true",
+  "results": {
+    "k8s": {
+      "ok": true,
+      "docs": [
+        {
+          "t": "map",
+          "v": [
+            {
+              "k": {
+                "t": "str",
+                "v": "backup_time"
+              },
+              "v": {
+                "t": "str",
+                "v": "12:30"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "batch_size"
+              },
+              "v": {
+                "t": "int",
+                "v": "1000"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "confirm"
+              },
+              "v": {
+                "t": "bool",
+                "v": true
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "country"
+              },
+              "v": {
+                "t": "bool",
+                "v": false
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "file_mode"
+              },
+              "v": {
+                "t": "int",
+                "v": "420"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "month"
+              },
+              "v": {
+                "t": "int",
+                "v": "8"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "octal_v12"
+              },
+              "v": {
+                "t": "int",
+                "v": "420"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "release_date"
+              },
+              "v": {
+                "t": "str",
+                "v": "2026-12-20"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "snowflake_id"
+              },
+              "v": {
+                "t": "int",
+                "v": "9007199254740993"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "timeout_ms"
+              },
+              "v": {
+                "t": "int",
+                "v": "100000"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "true"
+              },
+              "v": {
+                "t": "map",
+                "v": [
+                  {
+                    "k": {
+                      "t": "str",
+                      "v": "push"
+                    },
+                    "v": {
+                      "t": "bool",
+                      "v": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "ansible": {
+      "ok": true,
+      "docs": [
+        {
+          "t": "map",
+          "v": [
+            {
+              "k": {
+                "t": "str",
+                "v": "country"
+              },
+              "v": {
+                "t": "bool",
+                "v": false
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "confirm"
+              },
+              "v": {
+                "t": "str",
+                "v": "y"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "backup_time"
+              },
+              "v": {
+                "t": "int",
+                "v": "750"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "file_mode"
+              },
+              "v": {
+                "t": "int",
+                "v": "420"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "octal_v12"
+              },
+              "v": {
+                "t": "str",
+                "v": "0o644"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "month"
+              },
+              "v": {
+                "t": "str",
+                "v": "08"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "batch_size"
+              },
+              "v": {
+                "t": "int",
+                "v": "1000"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "timeout_ms"
+              },
+              "v": {
+                "t": "str",
+                "v": "1e5"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "release_date"
+              },
+              "v": {
+                "t": "date",
+                "v": "2026-12-20"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "snowflake_id"
+              },
+              "v": {
+                "t": "int",
+                "v": "9007199254740993"
+              }
+            },
+            {
+              "k": {
+                "t": "bool",
+                "v": true
+              },
+              "v": {
+                "t": "map",
+                "v": [
+                  {
+                    "k": {
+                      "t": "str",
+                      "v": "push"
+                    },
+                    "v": {
+                      "t": "bool",
+                      "v": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "compose": {
+      "ok": true,
+      "docs": [
+        {
+          "t": "map",
+          "v": [
+            {
+              "k": {
+                "t": "str",
+                "v": "backup_time"
+              },
+              "v": {
+                "t": "str",
+                "v": "12:30"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "batch_size"
+              },
+              "v": {
+                "t": "int",
+                "v": "1000"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "confirm"
+              },
+              "v": {
+                "t": "str",
+                "v": "y"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "country"
+              },
+              "v": {
+                "t": "str",
+                "v": "NO"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "file_mode"
+              },
+              "v": {
+                "t": "int",
+                "v": "420"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "month"
+              },
+              "v": {
+                "t": "float",
+                "v": "8"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "octal_v12"
+              },
+              "v": {
+                "t": "int",
+                "v": "420"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "on"
+              },
+              "v": {
+                "t": "map",
+                "v": [
+                  {
+                    "k": {
+                      "t": "str",
+                      "v": "push"
+                    },
+                    "v": {
+                      "t": "bool",
+                      "v": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "release_date"
+              },
+              "v": {
+                "t": "datetime",
+                "v": "2026-12-20T00:00:00Z"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "snowflake_id"
+              },
+              "v": {
+                "t": "int",
+                "v": "9007199254740993"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "timeout_ms"
+              },
+              "v": {
+                "t": "float",
+                "v": "100000"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "js": {
+      "ok": true,
+      "docs": [
+        {
+          "t": "map",
+          "v": [
+            {
+              "k": {
+                "t": "str",
+                "v": "country"
+              },
+              "v": {
+                "t": "str",
+                "v": "NO"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "confirm"
+              },
+              "v": {
+                "t": "str",
+                "v": "y"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "backup_time"
+              },
+              "v": {
+                "t": "str",
+                "v": "12:30"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "file_mode"
+              },
+              "v": {
+                "t": "int",
+                "v": "644"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "octal_v12"
+              },
+              "v": {
+                "t": "int",
+                "v": "420"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "month"
+              },
+              "v": {
+                "t": "int",
+                "v": "8"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "batch_size"
+              },
+              "v": {
+                "t": "str",
+                "v": "1_000"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "timeout_ms"
+              },
+              "v": {
+                "t": "int",
+                "v": "100000"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "release_date"
+              },
+              "v": {
+                "t": "str",
+                "v": "2026-12-20"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "snowflake_id"
+              },
+              "v": {
+                "t": "int",
+                "v": "9007199254740992"
+              }
+            },
+            {
+              "k": {
+                "t": "str",
+                "v": "on"
+              },
+              "v": {
+                "t": "map",
+                "v": [
+                  {
+                    "k": {
+                      "t": "str",
+                      "v": "push"
+                    },
+                    "v": {
+                      "t": "bool",
+                      "v": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

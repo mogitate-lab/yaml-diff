@@ -1,0 +1,21 @@
+{
+  "name": "yaml-diff",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:wasm": "cd go && GOOS=js GOARCH=wasm go build -ldflags=\"-s -w\" -o ../public/parsers.wasm ./cmd/wasm && cp \"$(go env GOROOT)/lib/wasm/wasm_exec.js\" ../public/wasm_exec.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:58": "node tests/regression-58.mjs",
+    "test:e2e": "node tests/e2e-chrome.mjs"
+  },
+  "dependencies": {
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.52.0",
+    "vite": "^6.2.0"
+  }
+}
